@@ -53,12 +53,12 @@ catalog:
   '@types/react': 19.3.0        # 2026-11-21: approved by the orchestrator under the owner's delegation
   '@types/react-dom': 19.3.0    # 2026-11-21: approved by the orchestrator under the owner's delegation
   # Layer 4, auth (FW-S2): the four Better Auth packages move together (SA-02).
-  better-auth: 1.7.25
-  '@better-auth/core': 1.7.25
-  '@better-auth/passkey': 1.7.25
-  '@better-auth/drizzle-adapter': 1.7.25
+  better-auth: 1.7.28
+  '@better-auth/core': 1.7.28
+  '@better-auth/passkey': 1.7.28
+  '@better-auth/drizzle-adapter': 1.7.28
   '@simplewebauthn/browser': 13.3.0
   # Docs (Monday).
   '@scalar/api-reference': 1.78.1
 overrides:
-  '@better-auth/core': 1.7.25   # 2026-11-21: approved by the orchestrator under the owner's delegation
+  '@better-auth/core': 1.7.28   # 2026-11-21: approved by the orchestrator under the owner's delegation
